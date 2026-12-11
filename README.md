@@ -14,6 +14,7 @@ Grupo 18 · LAB VIII · Itkin-Pereyra-Schnaider · 2026
 | `sellos/` | Estampillas con papel, para el kit de identidad. |
 | `fotos/` | Fotos con marco de estampilla. |
 | `letras/` | Palabras escritas a mano (descubrí, aprendé, adquirí, atlas). |
+| `docs/` | Isométrica, perspectivas de cocina y comedor, y la pieza editorial. |
 | `sobremesa.mp3` | Sonido ambiente; se activa con el botón "Sobremesa". |
 | `thumb.jpg` | Miniatura para compartir. |
 | `video/` | Acá va el audiovisual cuando esté listo (ver abajo). |
@@ -21,11 +22,11 @@ Grupo 18 · LAB VIII · Itkin-Pereyra-Schnaider · 2026
 
 ## Cómo publicarla con GitHub Pages
 
-1. Entrá a github.com y creá un repositorio nuevo, por ejemplo `todos-a-la-mesa`. Puede ser público.
-2. En el repositorio, tocá **Add file → Upload files** y arrastrá **todo el contenido de esta carpeta** (no la carpeta en sí: `index.html` tiene que quedar en la raíz). Si no ves `.nojekyll` al arrastrar, no pasa nada.
+1. Entrá a github.com y usá tu repositorio `Landing-Todos-A-La-Mesa` (o creá uno nuevo). Puede ser público.
+2. Para actualizar, en el repositorio tocá **Add file → Upload files** y arrastrá **todo el contenido de esta carpeta** (no la carpeta en sí: `index.html` tiene que quedar en la raíz). Si no ves `.nojekyll` al arrastrar, no pasa nada.
 3. Tocá **Commit changes**.
 4. Andá a **Settings → Pages**. En **Source** elegí **Deploy from a branch**, rama `main` y carpeta `/ (root)`. Guardá.
-5. En uno o dos minutos la página queda en `https://TU-USUARIO.github.io/todos-a-la-mesa/`. Ese es el link para el QR.
+5. En uno o dos minutos la página queda en `https://nicoleitkin.github.io/Landing-Todos-A-La-Mesa/`. Ese es el link para el QR.
 
 ## Cuando tengas el audiovisual
 
